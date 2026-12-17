@@ -1,0 +1,17 @@
+{
+  "name": "bacoords/wpcom-connection-only-lab",
+  "description": "Minimal Jetpack Connection consumer for a WordPress.com MCP experiment",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.0",
+    "automattic/jetpack-autoloader": "5.0.0",
+    "automattic/jetpack-config": "3.0.0",
+    "automattic/jetpack-connection": "9.13.0"
+  },
+  "config": {
+    "allow-plugins": {"automattic/jetpack-autoloader": true},
+    "platform": {"php": "8.4.0"},
+    "sort-packages": true
+  }
+}
